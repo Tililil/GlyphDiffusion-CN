@@ -37,3 +37,16 @@ Thumbs.db
 
 # IDE (optional local settings)
 .idea/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/
+checkpoints/
+outputs*/
+.venv/
+.venv_v100/
+__pycache__/
+.ipynb_checkpoints/
+data/
+checkpoints/
+outputs*/
